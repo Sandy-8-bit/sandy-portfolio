@@ -1,4 +1,5 @@
 ﻿import type { Metadata, Viewport } from 'next';
+import '@fontsource/caveat/400.css';
 import './globals.css';
 import { person } from '@/data/content';
 
@@ -13,4 +14,5 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   const schema = { '@context': 'https://schema.org', '@type': 'Person', name: person.name, jobTitle: person.role, email: person.email, sameAs: [person.linkedin, person.github] };
   return <html lang="en"><body><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }} />{children}</body></html>;
 }
+
 

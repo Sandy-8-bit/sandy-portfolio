@@ -245,7 +245,7 @@ export default function Portfolio() {
       </AnimatePresence>
       <header className="topbar">
         <a className="brand" href="#top" aria-label="Santhosh V P home">
-          SVP<span>.</span>
+          SANTHOSH<span>.</span>
         </a>
         <span className="topbar-note">
           AVAILABLE FOR INTERESTING IDEAS <i />
@@ -354,7 +354,7 @@ export default function Portfolio() {
             <div className="photo-column">
               <div className="selection-box">
                 <div className="photo-backdrop">
-                  <span className="photo-cross">✳</span>
+
                   <PersonImage />
                 </div>
                 <span className="dimension">1080 × 1920</span>
@@ -734,6 +734,8 @@ export default function Portfolio() {
     </div>
   );
 }
+
+
 
 
 
